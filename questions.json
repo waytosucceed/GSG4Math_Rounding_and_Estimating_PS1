@@ -1,0 +1,324 @@
+{
+  "heading": "GSG4_Rounding Whole Numbers & Estimating Sums & Differences",
+  "topics": [
+    {
+      "heading": "Rounding Whole Numbers & Estimating Sums & Differences",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The number 64 is marked on the number line.<br>Round <b>64</b> to the nearest <b>10</b>."],
+    "options": [{"text": "60"},{"text": "65"},{"text": "70"},{"text": "63"}],
+    "image":"./assests/images/question/1.png",
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["The number 145 is marked on the number line.<br>Round <b>145</b> to the nearest <b>10</b>."],
+    "options": [{"text": "120"},{"text": "130"},{"text": "140"},{"text": "150"}],
+    "image":"./assests/images/question/2.png",
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["Round the following number as instructed.<br><br>Round 741 to the nearest 10 = ______<br>Round 741 to the nearest 100 = ______"],
+    "input": ["", ""],
+    "answer": ["740", "700"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["Round the following number as instructed.<br><br>Round 2736 to the nearest 10 = ______<br>Round 2736 to the nearest 100 = ______<br>Round 2736 to the nearest 1000 = ______"],
+    "input": ["", "", ""],
+    "answer": ["2740", "2700", "3000"]
+  },
+{
+    "questionNo": 5,
+    "question": [
+      "Round <b>418</b> and <b>672</b> to the nearest <b>hundred</b>, then add to estimate the sum."
+    ],
+    "htmlTemplate": "<div style='display:flex; justify-content:center; align-items:flex-end; gap:20px; margin-top:24px; font-size:1.2em;'><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>418</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>+</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>672</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>=</div><span class='input-placeholder' style='margin-bottom:0;'></span></div>",
+    "input": [
+      "",
+      "",
+      ""
+    ],
+    "answer": [
+      "400",
+      "700",
+      "1100"
+    ]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Round <b>94</b> and <b>37</b> to the nearest <b>ten</b>, then subtract to estimate the difference."
+    ],
+    "htmlTemplate": "<div style='display:flex; justify-content:center; align-items:flex-end; gap:20px; margin-top:24px; font-size:1.2em;'><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>94</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>&#8722;</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>37</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>=</div><span class='input-placeholder' style='margin-bottom:0;'></span></div>",
+    "input": [
+      "",
+      "",
+      ""
+    ],
+    "answer": [
+      "90",
+      "40",
+      "50"
+    ]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Each number below is rounded to the nearest <b>10</b>.<br>Which number <b>changes by the greatest amount</b>?"
+    ],
+    "options": [
+      {
+        "text": "34"
+      },
+      {
+        "text": "45"
+      },
+      {
+        "text": "59"
+      },
+      {
+        "text": "62"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "All the numbers below are rounded to the nearest <b>10</b>.<br>Which number <b>changes by the least amount</b>?"
+    ],
+    "options": [
+      {
+        "text": "41"
+      },
+      {
+        "text": "48"
+      },
+      {
+        "text": "55"
+      },
+      {
+        "text": "73"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Each number below is rounded to the nearest <b>10</b>.<br>Which number <b>changes by exactly 3</b>?"
+    ],
+    "options": [
+      {
+        "text": "27"
+      },
+      {
+        "text": "52"
+      },
+      {
+        "text": "64"
+      },
+      {
+        "text": "78"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "<b>Oliver </b>and <b>Mia </b>estimate the sum of <b>58 + 33</b>.<br><b>Oliver estimates</b>: 60 + 30 = 90<br><b>Mia estimates</b>: 50 + 30 = 80<br>Which estimate is <b>closer to the exact sum</b>?"
+    ],
+    "options": [
+      {
+        "text": "Oliver"
+      },
+      {
+        "text": "Mia"
+      },
+      {
+        "text": "Both are equally close"
+      },
+      {
+        "text": "Neither is close"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "<b>Oliver</b> and <b>Mia</b> estimate the difference <b>176 &#8722; 58</b>.<br>Each student rounds both numbers to the nearest 10 before estimating.<br><b>Oliver</b>: 180 &#8722; 60 = 120<br><b>Mia</b>: 170 &#8722; 60 = 110<br>Which estimate is <b>closer to the exact answer</b>?"
+    ],
+    "options": [
+      {
+        "text": "Oliver"
+      },
+      {
+        "text": "Mia"
+      },
+      {
+        "text": "Both are equally close"
+      },
+      {
+        "text": "The exact answer is needed"
+      }
+    ],
+    "answer": 0
+  },
+    {
+    "questionNo": 12,
+    "question": [
+      "The temperature in Sydney was <b>26&#176;C</b> in the afternoon and <b>18&#176;C</b> at night.<br>Round each temperature to the nearest <b>10&#176;C</b>, then estimate the decrease in temperature."
+    ],
+    "htmlTemplate": "<div style='display:flex; justify-content:center; align-items:flex-end; gap:20px; margin-top:24px; font-size:1.2em;'><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>26&#176;C</span><span>&#8595;</span><div style='display:flex; align-items:center; gap:4px;'><span class='input-placeholder'></span><span>&#176;C</span></div></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>&#8722;</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>18&#176;C</span><span>&#8595;</span><div style='display:flex; align-items:center; gap:4px;'><span class='input-placeholder'></span><span>&#176;C</span></div></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>=</div><div style='display:flex; align-items:center; gap:4px; margin-bottom:0;'><span class='input-placeholder'></span><span>&#176;C</span></div></div>",
+    "input": [
+      "",
+      "",
+      ""
+    ],
+    "answer": [
+      "30",
+      "20",
+      "10"
+    ]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A walking trail is <b>567 m</b> long. A hiker has already walked <b>184 m</b>.<br>Round each distance to the nearest <b>100 m</b>, then estimate how much distance remains."
+    ],
+    "htmlTemplate": "<div style='display:flex; justify-content:center; align-items:flex-end; gap:20px; margin-top:24px; font-size:1.2em;'><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>567 m</span><span>&#8595;</span><div style='display:flex; align-items:center; gap:4px;'><span class='input-placeholder'></span><span>m</span></div></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>&#8722;</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>184 m</span><span>&#8595;</span><div style='display:flex; align-items:center; gap:4px;'><span class='input-placeholder'></span><span>m</span></div></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>=</div><div style='display:flex; align-items:center; gap:4px; margin-bottom:0;'><span class='input-placeholder'></span><span>m</span></div></div>",
+    "input": [
+      "",
+      "",
+      ""
+    ],
+    "answer": [
+      "600",
+      "200",
+      "400"
+    ]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "First, estimate the sum of <b>38 and 62</b> by rounding each number to the nearest <b>10</b>.<br>Then, estimate the <b>difference</b> between this estimated sum and <b>74</b>.<br>What is the <b>final estimated value</b>?"
+    ],
+    "options": [
+      {
+        "text": "20"
+      },
+      {
+        "text": "50"
+      },
+      {
+        "text": "40"
+      },
+      {
+        "text": "30"
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "First, estimate the sum of <b>69 and 24</b> by rounding each number to the nearest <b>10</b>.<br>Then, estimate the <b>difference</b> by rounding before subtracting <b>58</b>.<br>What is the <b>final estimated value</b>?"
+    ],
+    "options": [
+      {
+        "text": "20"
+      },
+      {
+        "text": "30"
+      },
+      {
+        "text": "40"
+      },
+      {
+        "text": "50"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "First, estimate the <b>difference</b> between <b>91 and 46</b> by rounding each number to the nearest <b>10</b>.<br>Then, estimate the <b>sum </b>of this estimated difference and <b>27</b>, rounding before adding.<br>What is the <b>final estimated value</b>?"
+    ],
+    "options": [
+      {
+        "text": "60"
+      },
+      {
+        "text": "90"
+      },
+      {
+        "text": "80"
+      },
+      {
+        "text": "70"
+      }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Round each number to the nearest <b>10</b>, then estimate the sum."
+    ],
+    "htmlTemplate": "<div style='display:flex; justify-content:center; align-items:flex-end; gap:20px; margin-top:24px; font-size:1.2em;'><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>32</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>+</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>39</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>+</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>41</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>=</div><span class='input-placeholder' style='margin-bottom:0;'></span></div>",
+    "input": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": [
+      "30",
+      "40",
+      "40",
+      "110"
+    ]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Round each number as instructed, then estimate the sum."
+    ],
+    "htmlTemplate": "<div style='display:flex; justify-content:center; align-items:flex-end; gap:20px; margin-top:24px; font-size:1.2em;'><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>569</span><span style='font-size:0.7em;'>(nearest 100)</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>+</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>35</span><span style='font-size:0.7em;'>(nearest 10)</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>+</div><div style='display:flex; flex-direction:column; align-items:center; gap:6px;'><span>22</span><span style='font-size:0.7em;'>(nearest 10)</span><span>&#8595;</span><span class='input-placeholder'></span></div><div style='padding-bottom:12px; font-weight:bold; font-size:1.3em;'>=</div><span class='input-placeholder' style='margin-bottom:0;'></span></div>",
+    "input": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": [
+      "600",
+      "40",
+      "20",
+      "660"
+    ]
+  },
+  {
+    "questionNo": 19,
+    "question": ["A school canteen sold <b>57 sandwiches</b> in the morning and <b>38 sandwiches</b> in the afternoon.<br>Which is the <b>best estimate</b> of the total number of sandwiches sold?"],
+    "options": [{"text": "60"},{"text": "70"},{"text": "80"},{"text": "100"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["There were <b>88 students</b> on the playground before lunch and <b>41 students</b> after lunch.<br>Which is the <b>best estimate</b> of how many <b>fewer students</b> were on the playground after lunch?"],
+    "options": [{"text": "30"},{"text": "40"},{"text": "50"},{"text": "60"}],
+    "answer": 2
+  }
+
+]
+
+    }
+  ]
+}
